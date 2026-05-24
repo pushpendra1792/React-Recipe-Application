@@ -35,3 +35,13 @@ With structured ingredient checklists, clean numbered instructions, responsive g
 ```bash
 git clone https://github.com/your-username/recipe-nest.git
 cd recipe-nest
+
+### 2. Install Dependencies
+```bash
+npm install
+
+### 3. Run the server...
+
+npm run dev
+
+## Enjoy the APPlication
