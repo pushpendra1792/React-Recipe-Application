@@ -38,11 +38,11 @@ git clone https://github.com/your-username/recipe-nest.git
 cd recipe-nest
 
 2. Install Dependencies
-```bash
+
 npm install
 
 3. Run the server...
-```bash
+
 npm run dev
 
 ## Enjoy My APPlication 
