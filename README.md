@@ -31,17 +31,18 @@ With structured ingredient checklists, clean numbered instructions, responsive g
 
 ## 🚀 Getting Started
 
-### 1. Clone the repository
+1 . Clone the repository
 ```bash
 git clone https://github.com/your-username/recipe-nest.git
+
 cd recipe-nest
 
-### 2. Install Dependencies
+2. Install Dependencies
 ```bash
 npm install
 
-### 3. Run the server...
-
+3. Run the server...
+```bash
 npm run dev
 
-## Enjoy the APPlication
+## Enjoy My APPlication 
